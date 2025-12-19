@@ -1,2 +1,2 @@
-# Gestion-d-activit-s
-un programme pour noter les mouvements des differents activités
+# Assistant AI
+un programme demo pour parler avec un assistant ai sur des questions pré-enrégistrés
